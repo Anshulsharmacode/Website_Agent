@@ -1,0 +1,4 @@
+django>=5.0
+litellm>=1.0.0
+google-generativeai
+python-dotenv
